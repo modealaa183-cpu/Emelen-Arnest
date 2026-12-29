@@ -491,6 +491,14 @@ header .logo{color:#21182a}header .logo em{color:#ae1762}header nav a{color:#281
 #contact .contact-socials{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;max-width:1000px;margin:0 auto 35px}#contact .social-pill{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:15px;padding:26px 14px;min-height:150px;font-size:20px;font-weight:800;border-radius:20px;background:#1e162b;border:1px solid #be9cff41;color:#fff;transition:transform .3s,border-color .3s}#contact .social-pill:hover{transform:translateY(-5px);border-color:#ff74b7}#contact .social-pill svg{width:58px;height:58px;stroke:none;fill:none;flex-shrink:0}
 @media(max-width:980px){header,header.scrolled{grid-template-columns:1fr auto;padding:17px 24px}header nav{background:#f8f6f0!important}header nav ul{gap:20px}.cover-role{top:47%;right:4%;width:25vw}.cover-role h2{font-size:clamp(20px,2.5vw,29px)}.cover-role p{font-size:11px}.adobe-ae{top:31%;right:8%}.adobe-id{top:70%;right:12%}#contact .contact-socials{grid-template-columns:repeat(2,minmax(0,1fr));max-width:630px}}
 @media(max-width:660px){.cover-role{top:91px;right:0;left:0;width:100%;text-align:center;padding:0 16px;z-index:6}.cover-role h2{font-size:17px;letter-spacing:-.01em;margin:0 0 4px}.cover-role h2 br{display:none}.cover-role p{font-size:10px;margin:2px 0}.cover-name{top:25%}.cover-name h1{font-size:clamp(53px,13vw,77px)}.adobe-ae{top:42%;right:7%}.adobe-id{top:67%;right:9%}.artist-work .editorial-heading h2,.artist-about .editorial-heading h2{font-size:60px}#contact .social-pill{min-height:122px;font-size:17px;gap:10px}#contact .social-pill svg{height:48px;width:48px}}
+</style><style id="emelen-clean-layering">
+.portfolio-cover .cover-background-art{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none}.portfolio-cover .cover-background-art .cover-orbit{z-index:0;border-width:1.6px;border-color:#c6a1fa62}.portfolio-cover .cover-background-art .orbit-b{border-color:#ff82a346}.portfolio-cover .cover-background-art .cover-trails{z-index:0;opacity:.94}
+.portfolio-cover .cover-name{top:clamp(125px,17vh,180px);z-index:2}.portfolio-cover .cover-name h1{font-size:clamp(85px,12.1vw,182px)}
+.portfolio-cover .cover-portrait{z-index:3;bottom:110px;height:clamp(505px,73vh,765px)}.portfolio-cover .cover-art{z-index:4}
+.portfolio-cover .adobe-ps,.portfolio-cover .adobe-ae{top:39.2%}.portfolio-cover .adobe-ai{top:66%}.portfolio-cover .adobe-id{top:76%}
+.portfolio-cover .cover-role{top:56%;right:6%}.portfolio-cover::after{content:"";position:absolute;bottom:0;inset-inline:0;height:125px;z-index:5;pointer-events:none;background:linear-gradient(0deg,#09070d 0%,#09070d99 44%,transparent)}
+@media(max-width:980px){.portfolio-cover .cover-name{top:18vh}.portfolio-cover .cover-name h1{font-size:clamp(64px,12.1vw,116px)}.portfolio-cover .cover-portrait{bottom:88px;height:clamp(470px,69vh,640px)}.portfolio-cover .cover-role{top:55%;right:4%}.portfolio-cover .adobe-ps,.portfolio-cover .adobe-ae{top:39%}.portfolio-cover .adobe-id{top:75%}}
+@media(max-width:660px){.portfolio-cover .cover-name{top:23%}.portfolio-cover .cover-name h1{font-size:clamp(55px,13.2vw,80px)}.portfolio-cover .cover-portrait{bottom:80px;height:clamp(405px,60vh,535px)}.portfolio-cover .cover-role{top:91px;right:0}.portfolio-cover .adobe-ps,.portfolio-cover .adobe-ae{top:45%}.portfolio-cover .adobe-ai,.portfolio-cover .adobe-id{top:67%}.portfolio-cover::after{height:95px}}
 </style></head>
 <body>
 
@@ -531,24 +539,20 @@ header .logo{color:#21182a}header .logo em{color:#ae1762}header nav a{color:#281
 
 <!-- ================= HERO ================= -->
 <section class="hero portfolio-cover" id="top">
-  <div class="cover-grid" aria-hidden="true"></div>
+  <div class="cover-grid" aria-hidden="true"></div><div class="cover-background-art" aria-hidden="true"><div class="cover-orbit orbit-a"></div><div class="cover-orbit orbit-b"></div><svg viewBox="0 0 1440 850" preserveAspectRatio="xMidYMid meet" class="cover-trails"><path pathLength="1" d="M75 365C160 221 363 359 260 514S154 685 371 641" stroke="#ff4b99" stroke-width="3.2" fill="none" stroke-linecap="round"/><path pathLength="1" d="M1085 234C1280 175 1380 403 1230 505S1097 607 1388 691" stroke="#ad83ff" stroke-width="3.2" fill="none" stroke-linecap="round"/><g stroke="#e9b8d2" stroke-width="1"><path d="M143 150v20m-10-10h20M1290 648v20m-10-10h20M304 218v16m-8-8h16M1160 138v16m-8-8h16"/></g></svg></div>
   
   <div class="cover-name"><h1><span>EMELEN</span><em>ARNEST</em></h1></div>
   <div class="cover-halo" aria-hidden="true"></div>
   <div class="cover-portrait"><img src="portrait-cutout.svg" alt="Emelen Arnest, Senior Graphic Designer" loading="eager" fetchpriority="high"></div>
   <div class="cover-art" aria-hidden="true">
-   <div class="cover-orbit orbit-a"></div><div class="cover-orbit orbit-b"></div>
+   
    <div class="adobe-badge adobe-ps" title="Adobe Photoshop"><b>Ps</b><span>Photoshop</span></div>
    <div class="adobe-badge adobe-ai" title="Adobe Illustrator"><b>Ai</b><span>Illustrator</span></div>
    <div class="adobe-badge adobe-ae" title="Adobe After Effects"><b>Ae</b><span>After Effects</span></div>
    <div class="adobe-badge adobe-id" title="Adobe InDesign"><b>Id</b><span>InDesign</span></div>
-   <svg viewBox="0 0 1440 850" preserveAspectRatio="xMidYMid meet" class="cover-trails"><path pathLength="1" d="M75 365C160 221 363 359 260 514S154 685 371 641" stroke="#ff4b99" stroke-width="2.6" fill="none" stroke-linecap="round"/><path pathLength="1" d="M1085 234C1280 175 1380 403 1230 505S1097 607 1388 691" stroke="#ad83ff" stroke-width="2.6" fill="none" stroke-linecap="round"/><g stroke="#e9b8d2" stroke-width="1"><path d="M143 150v20m-10-10h20M1290 648v20m-10-10h20M304 218v16m-8-8h16M1160 138v16m-8-8h16"/></g></svg>
+   
   </div>
-  <div class="cover-role"><h2>Senior Graphic<br class="role-break"> Designer</h2><p>Visual Design · Creative Direction</p><p>Branding · Motion · Print · Social</p></div><div class="cover-bottom">
-    <div class="cover-actions"><a href="#work" class="btn btn-primary">View My Work</a><a href="#contact" class="btn btn-ghost">Contact Me</a></div>
-    
-  </div>
-</section>
+  <div class="cover-role"><h2>Senior Graphic<br class="role-break"> Designer</h2><p>Visual Design · Creative Direction</p><p>Branding · Motion · Print · Social</p></div></section>
 <section class="artist-about" id="about">
   <div class="container">
     <div class="editorial-heading reveal"><h2>About <em>Me</em></h2></div>
